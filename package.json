@@ -1,0 +1,65 @@
+{
+  "name": "vscode-find-up",
+  "type": "module",
+  "version": "0.0.1",
+  "packageManager": "pnpm@10.30.3",
+  "author": {
+    "name": "Vida Xie",
+    "email": "vida_2020@163.com",
+    "url": "https://github.com/9romise"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/9romise/vscode-find-up#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/9romise/vscode-find-up.git"
+  },
+  "bugs": {
+    "url": "https://github.com/9romise/vscode-find-up/issues"
+  },
+  "keywords": [
+    "vscode",
+    "find-up"
+  ],
+  "sideEffects": false,
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "types": "./dist/index.d.mts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "tsdown --watch",
+    "build": "tsdown",
+    "test": "vitest",
+    "lint": "eslint .",
+    "lint:fix": "pnpm lint --fix",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "@types/vscode": "*"
+  },
+  "dependencies": {
+    "vscode-uri": "catalog:prod"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:dev",
+    "@vida0905/eslint-config": "catalog:dev",
+    "eslint": "catalog:dev",
+    "jest-mock-vscode": "catalog:dev",
+    "nano-staged": "catalog:dev",
+    "simple-git-hooks": "catalog:dev",
+    "tsdown": "catalog:dev",
+    "typescript": "catalog:dev",
+    "vitest": "catalog:dev"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "npx nano-staged"
+  },
+  "nano-staged": {
+    "*": "eslint --fix"
+  }
+}
