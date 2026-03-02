@@ -42,9 +42,6 @@
   "peerDependencies": {
     "@types/vscode": "*"
   },
-  "dependencies": {
-    "vscode-uri": "catalog:prod"
-  },
   "devDependencies": {
     "@types/node": "catalog:dev",
     "@vida0905/eslint-config": "catalog:dev",
