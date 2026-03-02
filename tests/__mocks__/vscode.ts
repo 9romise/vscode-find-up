@@ -6,26 +6,6 @@ const vscode = createVSCodeMock(vi)
 export const {
   Uri,
   workspace,
-  Range,
-  Position,
-  Location,
-  Selection,
-  ThemeColor,
-  ThemeIcon,
-  TreeItem,
-  TreeItemCollapsibleState,
-  Disposable,
-  MarkdownString,
-  CompletionItem,
-  CompletionItemKind,
-  CodeAction,
-  CodeActionKind,
-  WorkspaceEdit,
-  Diagnostic,
-  DiagnosticSeverity,
-  DiagnosticTag,
-  window,
-  languages,
 } = vscode
 
 export default vscode
