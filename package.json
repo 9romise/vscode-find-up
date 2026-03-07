@@ -26,13 +26,12 @@
   ],
   "sideEffects": false,
   "exports": {
-    ".": "./dist/index.mjs",
-    "./access": "./dist/access.mjs",
-    "./find": "./dist/find.mjs",
-    "./walk": "./dist/walk.mjs",
+    ".": "./dist/index.js",
+    "./access": "./dist/access.js",
+    "./find": "./dist/find.js",
+    "./walk": "./dist/walk.js",
     "./package.json": "./package.json"
   },
-  "types": "./dist/index.d.mts",
   "files": [
     "dist"
   ],

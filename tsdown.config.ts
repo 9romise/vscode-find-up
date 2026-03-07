@@ -8,4 +8,5 @@ export default defineConfig({
   dts: true,
   entry: ['src/*.ts', '!src/*.test.ts'],
   exports: true,
+  platform: 'neutral',
 })
