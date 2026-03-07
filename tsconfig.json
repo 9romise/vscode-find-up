@@ -4,6 +4,9 @@
     "lib": ["ESNext"],
     "module": "ESNext",
     "moduleResolution": "Bundler",
+    "paths": {
+      "#test-utils": ["./tests/utils"]
+    },
     "resolveJsonModule": true,
     "strict": true,
     "noFallthroughCasesInSwitch": true,
