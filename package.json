@@ -27,6 +27,9 @@
   "sideEffects": false,
   "exports": {
     ".": "./dist/index.mjs",
+    "./access": "./dist/access.mjs",
+    "./find": "./dist/find.mjs",
+    "./walk": "./dist/walk.mjs",
     "./package.json": "./package.json"
   },
   "types": "./dist/index.d.mts",
