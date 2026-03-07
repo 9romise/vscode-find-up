@@ -1,4 +1,8 @@
 export {
+  ok as accessOk,
+} from './access'
+
+export {
   any as findAny,
   up as findUp,
 } from './find'

@@ -1,6 +1,6 @@
-import type { FileSystem } from 'vscode'
 import type { Options } from './walk'
 import { Uri, workspace } from 'vscode'
+import { ok as accessOk } from './access'
 import { up as walkUp } from './walk'
 
 /**
@@ -22,7 +22,7 @@ export async function up(name: string, options: Options = {}): Promise<Uri | und
     for (dir of walkUp(folder, options)) {
       tmp = Uri.joinPath(dir, name)
 
-      if (await hasEntry(workspace.fs, tmp))
+      if (await accessOk(tmp))
         return tmp
     }
   }
@@ -50,18 +50,9 @@ export async function any(names: string[], options: Options = {}): Promise<Uri |
       for (j = 0; j < len; j++) {
         tmp = Uri.joinPath(dir, names[j])
 
-        if (await hasEntry(workspace.fs, tmp))
+        if (await accessOk(tmp))
           return tmp
       }
     }
-  }
-}
-
-async function hasEntry(fs: FileSystem, uri: Uri): Promise<boolean> {
-  try {
-    await fs.stat(uri)
-    return true
-  } catch {
-    return false
   }
 }
