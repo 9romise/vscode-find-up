@@ -13,11 +13,17 @@ export interface Options {
 }
 
 export function* up(base: Uri, options: Options = {}): Generator<Uri> {
-  const { cwd = workspace.getWorkspaceFolder(base)?.uri ?? Uri.file('/') } = options
+  const { cwd } = options
+
+  const root = (
+    cwd
+      ? workspace.getWorkspaceFolder(cwd)?.uri
+      : workspace.workspaceFolders?.[0].uri
+  ) ?? Uri.file('/')
 
   const last = typeof options.stopAt === 'string'
-    ? Uri.joinPath(cwd, options.stopAt)
-    : options.stopAt ?? cwd
+    ? Uri.joinPath(root, options.stopAt)
+    : options.stopAt ?? root
 
   let current = base
   while (true) {

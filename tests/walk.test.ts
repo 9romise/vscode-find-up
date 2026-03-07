@@ -1,10 +1,11 @@
+import type { Options } from '../src/walk'
 import { resolve } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { Uri } from 'vscode'
 import { up as walk } from '../src/walk'
 import { FIXTURES_FOLDER } from './utils'
 
-function collect(base: Uri, options?: Parameters<typeof walk>[1]) {
+function collect(base: Uri, options?: Options) {
   return Array.from(walk(base, options), (uri) => uri.path)
 }
 
