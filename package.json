@@ -48,11 +48,13 @@
     "@types/vscode": "*"
   },
   "devDependencies": {
+    "@arethetypeswrong/core": "catalog:dev",
     "@types/node": "catalog:dev",
     "@vida0905/eslint-config": "catalog:dev",
     "eslint": "catalog:dev",
     "jest-mock-vscode": "catalog:dev",
     "nano-staged": "catalog:dev",
+    "publint": "catalog:dev",
     "simple-git-hooks": "catalog:dev",
     "tsdown": "catalog:dev",
     "typescript": "catalog:dev",
