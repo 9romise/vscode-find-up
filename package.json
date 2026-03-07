@@ -1,7 +1,7 @@
 {
   "name": "vscode-find-up",
   "type": "module",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "packageManager": "pnpm@10.30.3",
   "author": {
     "name": "Vida Xie",
