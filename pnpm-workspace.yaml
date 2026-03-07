@@ -3,12 +3,12 @@ trustPolicy: no-downgrade
 
 catalogs:
   dev:
-    '@types/node': ^25.3.3
+    '@types/node': ^25.3.5
     '@vida0905/eslint-config': ^2.10.1
-    eslint: ^10.0.2
+    eslint: ^10.0.3
     jest-mock-vscode: ^4.11.0
     nano-staged: ^0.9.0
     simple-git-hooks: ^2.13.1
-    tsdown: ^0.20.3
+    tsdown: ^0.21.0
     typescript: ^5.9.3
     vitest: ^4.0.18

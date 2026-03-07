@@ -2,7 +2,10 @@ import { defineConfig } from 'tsdown'
 
 /// keep-sorted
 export default defineConfig({
-  entry: ['src/*'],
+  deps: {
+    neverBundle: ['vscode'],
+  },
+  dts: true,
+  entry: ['src/*.ts', '!src/*.test.ts'],
   exports: true,
-  external: ['vscode'],
 })
