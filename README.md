@@ -40,8 +40,8 @@ for (const dir of walkUp(startUri)) {
 Subpath imports are also available:
 
 ```ts
-import { up as findUp } from 'vscode-find-up/find'
 import { ok as accessOk } from 'vscode-find-up/access'
+import { up as findUp } from 'vscode-find-up/find'
 import { up as walkUp } from 'vscode-find-up/walk'
 ```
 

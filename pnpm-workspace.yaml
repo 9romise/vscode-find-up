@@ -12,5 +12,3 @@ catalogs:
     tsdown: ^0.20.3
     typescript: ^5.9.3
     vitest: ^4.0.18
-  prod:
-    vscode-uri: ^3.1.0
