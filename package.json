@@ -19,6 +19,9 @@
   },
   "keywords": [
     "vscode",
+    "find",
+    "up",
+    "findup",
     "find-up"
   ],
   "sideEffects": false,
